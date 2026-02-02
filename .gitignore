@@ -1,0 +1,53 @@
+# ===================
+# Python
+# ===================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# ===================
+# Data & Models
+# ===================
+# CIFAR-10 dataset (downloaded automatically)
+data/
+
+# Trained model weights (large binary files)
+*.pth
+*.pt
+*.ckpt
+
+# ===================
+# Generated Outputs
+# ===================
+
+# ===================
+# IDE & Editor
+# ===================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ===================
+# Jupyter Notebooks
+# ===================
+.ipynb_checkpoints/
+*.ipynb
+
+# ===================
+# Logs & Misc
+# ===================
+*.log
+*.tmp
+.cache/
